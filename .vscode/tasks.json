@@ -1,0 +1,15 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run selected Python file",
+			"type": "shell",
+			"command": "C:\\Users\\User6\\pip-practice\\.venv\\Scripts\\python.exe",
+			"args": [
+				"C:\\Users\\User6\\pip-practice\\.py"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
