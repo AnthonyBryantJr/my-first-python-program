@@ -29,7 +29,6 @@ while play_again.lower() == "yes":
             print("Too low!")
         else:
             print("Too high!")
-            
             remaining = max_attempts - attempts
             if remaining > 0:
                 print(f"{remaining} attempts remaining")
